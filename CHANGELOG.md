@@ -1,5 +1,9 @@
 # 更新记录（每次发包同时打 tag 出 GitHub Release）
 
+## 0.1.1（2026-12-06）
+
+- 作者与版权人改为 iLang Inc.：package.json 的 author 与 LICENSE 跟随 2026-12-06 的署名决定。代码、随带的书和技能都不变。
+
 ## 0.1.0（2026-11-25）
 
 - 第一版。一个技能 `seo-tijian`（口令「SEO 体检」「SEO 复检」）和一个取书工具 `seo_book`；工程书 DSH-SEO 1.0 随包带着，按 toc、head、各模块、tail 分页取，不联网、不带钥匙。
