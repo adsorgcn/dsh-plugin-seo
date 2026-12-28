@@ -1,5 +1,9 @@
 # 更新记录（每次发包同时打 tag 出 GitHub Release）
 
+## 0.1.2（2026-12-28）
+
+- engines.dsh 去掉上限：`>=0.2.1-rc.5 <0.3.0` 改为 `>=0.2.1-rc.5`。DeepSeek Harness 0.3.0 起的版本（含 0.4.0-rc.1）此前被兼容性检查拒装，宿主按 includePrerelease 判范围，去掉上限后预发布版也能装。代码、随带的书和技能都不变。
+
 ## 0.1.1（2026-12-06）
 
 - 作者与版权人改为 iLang Inc.：package.json 的 author 与 LICENSE 跟随 2026-12-06 的署名决定。代码、随带的书和技能都不变。

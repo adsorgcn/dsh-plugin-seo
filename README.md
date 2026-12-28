@@ -8,7 +8,7 @@ iLang DSH 工具包的官方插件，也能单独用。装上以后，对你的 
 
 ## 怎么装
 
-最短的路：装好 DeepSeek Harness（0.2.1-rc.5 及以上的 0.2.x），侧栏「插件」→「添加插件」填 `dsh-plugin-seo`，装好说一句「SEO 体检」加网址。命令行：`dsh plugin --profile desktop add dsh-plugin-seo`。
+最短的路：装好 DeepSeek Harness（0.2.1-rc.5 及以上），侧栏「插件」→「添加插件」填 `dsh-plugin-seo`，装好说一句「SEO 体检」加网址。命令行：`dsh plugin --profile desktop add dsh-plugin-seo`。
 
 装了 iLang DSH 工具包（https://dsh.ilang.guide/ ）的工作区多一份记忆交接，窗口关了进度还在；没装也能走，不用先去装。
 
